@@ -1,7 +1,7 @@
 # DigiMovie — public project archive
 
 **Snapshot date:** 2026-12-19  
-**Repository:** [arminradin2026-hash/digimovie-public](https://github.com/arminradin2026-hash/digimovie-public)  
+**Repository:** [`arminradin2026-hash/digimovie-public`](https://github.com/arminradin2026-hash/digimovie-public)  
 **Publication status:** documentation-only snapshot; application source is not published here yet.
 
 This repository is intentionally separate from the private forensic workbench and starts with its own clean Git history. Its initial contents document the project's provenance, verified reconstruction milestones, business direction, current technical limits and publication safeguards.
