@@ -12,8 +12,8 @@ This is not the original developer source and does not claim byte-for-byte recov
 
 ## Input provenance
 
-- Android APK SHA-256: \`69d1a0aaf21a99d737d09e768c379a02d1aea70bf3cdae666b4d3374e3168231\`
-- Windows installer SHA-256: \`f14052a43816eb091984e4c597db29bd02451639b739ee822f1c4dc23f0a2e4b\`
+- Android APK SHA-256: `69d1a0aaf21a99d737d09e768c379a02d1aea70bf3cdae666b4d3374e3168231`
+- Windows installer SHA-256: `f14052a43816eb091984e4c597db29bd02451639b739ee822f1c4dc23f0a2e4b`
 
 The original installer binaries are intentionally not included in this public documentation snapshot.
 
@@ -23,8 +23,8 @@ The original installer binaries are intentionally not included in this public do
 - Windows Inno Setup 6.5.2 payload: 203 files extracted and integrity-tested.
 - JADX fallback output: partial only; the run reported 63 processing errors and is not described as a clean decompile.
 - DAE pseudocode inventory: 831 Android and 993 Windows files. These are decompiler outputs, not original source-file counts.
-- Android AOT payload: ARM64 \`libapp.so\`.
-- Windows AOT payload: x86-64 ELF \`app/data/app.so\`.
+- Android AOT payload: ARM64 `libapp.so`.
+- Windows AOT payload: x86-64 ELF `app/data/app.so`.
 - Shared library paths: 149; 110 of 115 shared-path assets compared byte-identical.
 
 ## Reconstruction milestones
@@ -54,7 +54,7 @@ The original installer binaries are intentionally not included in this public do
 The hosted validation required multiple evidence-led iterations:
 
 1. Initial main-branch run: dependency resolution and runner generation worked; analysis then surfaced decompiler pseudocode/forensic material that should not be treated as application Dart source.
-2. Run #2: analyzer found 26 informational deprecation notices on both platforms. CI was changed to \`flutter analyze --no-fatal-infos\`; warnings and errors remain blocking.
+2. Run #2: analyzer found 26 informational deprecation notices on both platforms. CI was changed to `flutter analyze --no-fatal-infos`; warnings and errors remain blocking.
 3. Run #3: tests exposed offscreen controls, a contradictory unchanged-position case, marker-case expectations and a real 34-pixel poster-shelf overflow. The shelf overflow was fixed in app UI; test assumptions were corrected to match observed case-sensitive behaviour.
 4. Run #4: cancelled because a newer commit triggered the workflow's cancel-in-progress policy.
 5. Run #5: remaining test failures included subtitle-size control hit-testing, a case-sensitive codec/container marker expectation, account navigation selection and episode callback selection.
@@ -72,11 +72,11 @@ A separate candidate branch was prepared with:
 - Original app assets/fonts/documents removed.
 - Generic Flutter icons/containers replacing original app logo and image placeholders.
 - System font fallback replacing original IRANYekanX font registration.
-- Fixed API host replaced by a compile-time \`DIGIMOVIE_API_BASE_URL\` setting with a non-production default.
+- Fixed API host replaced by a compile-time `DIGIMOVIE_API_BASE_URL` setting with a non-production default.
 - Raw forensic evidence directories and private repository notes excluded.
 - Reconstructed Dart source and all tests retained.
 
-This candidate passed hosted run #18. It remains an internal candidate: its Git history descends from the private forensic repository and it must not be made public directly. On 2026-12-19, a separate public repository (\`arminradin2026-hash/digimovie-public\`) was created and connected. Its initial publication is documentation-only, with an independent clean history; the candidate source has not been copied into it.
+This candidate passed hosted run #18. It remains an internal candidate: its Git history descends from the private forensic repository and it must not be made public directly. On 2026-12-19, a separate public repository (`arminradin2026-hash/digimovie-public`) was created and connected. Its initial publication is documentation-only, with an independent clean history; the candidate source has not been copied into it.
 
 ## Current implementation boundary
 

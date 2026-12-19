@@ -12,8 +12,8 @@ Run #18 candidate validation:
 
 ## Asset-free candidate output integrity
 
-- Android debug APK: 148,521,249 bytes; SHA-256 \`3a16bee08c8a6b9eeb62938a3269fad74a8cf94064dcc07d44b212815024e679\`; archive integrity passed.
-- Windows debug ZIP: 34,043,069 bytes; SHA-256 \`31d9706f0cfb8600873b12e4500c14391eb318c2c2547ffacf00725d5125ff7a\`; archive integrity passed.
+- Android debug APK: 148,521,249 bytes; SHA-256 `3a16bee08c8a6b9eeb62938a3269fad74a8cf94064dcc07d44b212815024e679`; archive integrity passed.
+- Windows debug ZIP: 34,043,069 bytes; SHA-256 `31d9706f0cfb8600873b12e4500c14391eb318c2c2547ffacf00725d5125ff7a`; archive integrity passed.
 - Both candidate packages were checked for original asset path/font/document markers; none were found.
 
 ## Implementation boundary
