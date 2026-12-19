@@ -1,0 +1,37 @@
+[
+  {
+    "file": "BUSINESS_MODEL_OVERVIEW.md",
+    "bytes": 3949,
+    "sha256": "f1134b8b6ac20acf6428bb8df414ba489b78940cd8dfc1f939748acd298c6043"
+  },
+  {
+    "file": "LICENSE_STATUS.md",
+    "bytes": 1039,
+    "sha256": "85d66c28b11e92a1df5ed8275d7d0bf14b251159366786fb3fb9053157ac99a9"
+  },
+  {
+    "file": "PROJECT_DECISION_LOG.md",
+    "bytes": 3943,
+    "sha256": "a8af077aaee34b5564989ef34b81fe7d5bbffc4e5a058d2593409058813509d3"
+  },
+  {
+    "file": "PROJECT_HISTORY.md",
+    "bytes": 7296,
+    "sha256": "6103d60d5fbc17d7ed3e4223a5693894597ba5aa9839bc89afa08fa562a95859"
+  },
+  {
+    "file": "PUBLIC_SOURCE_CANDIDATE_CI.md",
+    "bytes": 2337,
+    "sha256": "0a4da3120b0181921fc4298ff534afe4d004c7d5e97db14083289a4c2c69bf37"
+  },
+  {
+    "file": "README.md",
+    "bytes": 3392,
+    "sha256": "7eb20ea154a53204c82e605882d8960e78fadb023284a0ae0bd14e834407e5fe"
+  },
+  {
+    "file": "TECHNICAL_STATUS.md",
+    "bytes": 1561,
+    "sha256": "63fd8c936e1d2c1a8a1a6b76b304ab18b85e96644ae605db6f2c14cb08942af6"
+  }
+]
